@@ -17,7 +17,7 @@
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "devDependencies": {
-    "@devcontainers/cli": "0.90.0",
+    "@devcontainers/cli": "0.91.0",
     "prettier": "3.10.1"
   }
 }
